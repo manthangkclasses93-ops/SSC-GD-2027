@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14213d">
+<title>SSC GD 2027 — Master Priority Checklist</title>
+<style>
+:root{--navy:#14213d;--blue:#2456a6;--bg:#f3f6fb;--card:#fff;--ink:#172033;--muted:#657187;--line:#e3e8f1;--green:#137a4b;--amber:#956000;--red:#a53c3c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
+header{background:linear-gradient(135deg,#14213d,#2456a6);color:#fff;padding:24px 17px 22px;border-radius:0 0 23px 23px}
+header h1{font-size:23px;margin:0 0 4px}header p{margin:0;color:#dce7ff;font-size:13px}
+main{max-width:850px;margin:auto;padding:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}
+.stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.bar{height:10px;background:#e8edf5;border-radius:20px;overflow:hidden;margin:10px 0}.fill{height:100%;width:0;background:var(--green);transition:width .2s}
+h2{font-size:18px;margin:0 0 8px}h3{font-size:15px;margin:16px 0 5px}
+.note{font-size:12px;color:var(--muted)}.callout{background:#edf4ff;border-left:4px solid var(--blue);padding:11px;border-radius:9px;font-size:13px}
+.tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 8px;position:sticky;top:0;background:var(--bg);z-index:2}
+.tabs button{white-space:nowrap}.tabs button.active{background:var(--navy);color:#fff}
+button{border:0;border-radius:10px;padding:9px 12px;background:#e7edf8;color:#1b376d;font-weight:650;font-size:13px}
+button.red{background:#fff0f0;color:var(--red)}
+.subject{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+.subject summary{cursor:pointer;list-style:none;padding:13px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:750}
+.subject summary::-webkit-details-marker{display:none}.subject summary small{font-size:11px;color:var(--muted);font-weight:500}
+.topic{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border-top:1px solid #f0f2f6;font-size:13px}
+.topic input{width:18px;height:18px;accent-color:var(--green);margin:2px 0 0;flex:0 0 auto}
+.topic.done .topicname{text-decoration:line-through;color:#8993a2}
+.topicbody{flex:1}.topicname{font-weight:650}.detail{font-size:12px;color:var(--muted);margin-top:2px}
+.pill{font-size:10px;font-weight:750;border-radius:30px;padding:2px 7px;white-space:nowrap}
+.high{background:#e8f5ed;color:#176b3c}.medium{background:#fff3dc;color:#875500}.low{background:#f0f1f5;color:#5f6877}
+.toolbar{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}
+.hidden{display:none!important}footer{text-align:center;padding:20px;color:var(--muted);font-size:11px}
+ul{padding-left:20px;margin:7px 0}li{margin:4px 0;font-size:13px}
+</style>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+</head>
+<body>
+<header><h1>SSC GD 2027</h1><p>केवल 2022, 2024 और 2025 के उपलब्ध PYQ संकलनों पर आधारित अध्ययन क्रम</p></header>
+<main>
+<section class="card">
+ <h2>तुम्हारी कुल तैयारी</h2><div class="bar"><div class="fill" id="fill"></div></div>
+ <div class="stats"><span id="done">0 पूरे</span><span id="total">0 टॉपिक</span><b id="pct">0%</b></div>
+ <div class="note" style="margin-top:8px">टिक मार्क इसी ब्राउज़र में सेव होंगे। ब्राउज़र डेटा साफ करने पर प्रगति मिट सकती है।</div>
+</section>
+<section class="card">
+ <h2>Priority कैसे समझें?</h2>
+ <div class="stats"><span class="pill high">सबसे पहले</span> सबसे ज्यादा समय, अभ्यास और बार-बार रिवीजन</div>
+ <div class="stats" style="margin-top:8px"><span class="pill medium">इसके बाद</span> मुख्य नियम और नियमित PYQ अभ्यास</div>
+ <div class="stats" style="margin-top:8px"><span class="pill low">अंत में</span> बेसिक पढ़ो; समय बचे तो विस्तार करो, पूरी तरह मत छोड़ो</div>
+ <div class="callout" style="margin-top:12px"><b>इस फाइल का आधार:</b> केवल तुम्हारे दिए हुए SSC GD 2022 (76 शिफ्ट), 2024 (53 शिफ्ट) और 2025 (42 शिफ्ट) के प्रश्नपत्र/उत्तर-कुंजी संकलन। कोई कोचिंग-लिस्ट या सामान्य अनुमान जोड़कर टॉपिक को ऊपर नहीं रखा गया है। <b>महत्वपूर्ण:</b> PDF संकलनों में कुछ प्रश्न चित्र/स्कैन या अपूर्ण टेक्स्ट में हैं; इसलिए यहाँ Priority बार-बार दिखने वाले प्रश्न-प्रकारों के आधार पर पढ़ाई का क्रम है, न कि हर टॉपिक की पूर्णतः सत्यापित प्रश्न-संख्या। जहाँ सटीक गिनती उपलब्ध नहीं है, वहाँ संख्या गढ़ी नहीं गई है।</div>
+</section>
+<section class="card">
+ <h2>पढ़ाई का सही क्रम — ऊपर से नीचे</h2>
+ <p class="note">हर विषय में टॉपिक पहले HIGH, फिर MEDIUM और अंत में LOW क्रम में रखे गए हैं। पहले HIGH टॉपिक्स के कॉन्सेप्ट, फिर उन्हीं के PYQ और दोहराव वाला अभ्यास पूरा करो।</p>
+ <div class="callout"><b>सबसे ज्यादा समय:</b> HIGH टॉपिक्स को दोबारा-तिबारा पढ़ो और उनके प्रश्नों की timed practice करो। <b>मध्यम समय:</b> MEDIUM टॉपिक्स के मुख्य नियम और PYQ। <b>कम समय:</b> LOW टॉपिक्स का बेसिक रिवीजन; इन्हें पूरी तरह मत छोड़ो।</div>
+ <p class="note" style="margin-top:9px">यह सूची तुम्हारे तीनों PYQ संकलनों के प्रश्न-प्रकारों के अनुसार बनाई गई है। इसे प्रश्नों की प्रमाणित topic-wise frequency table न समझें।</p>
+</section>
+<div class="tabs" id="tabs">
+ <button class="active" data-target="all">सभी</button><button data-target="reason">Reasoning</button><button data-target="math">Maths</button><button data-target="gk">GK/GS</button><button data-target="lang">हिंदी</button><button data-target="plan">Daily Plan</button>
+</div>
+<div id="all" class="panel">
+ <div class="toolbar"><button id="open">सभी खोलें</button><button id="close">सभी बंद करें</button><button class="red" id="reset">Progress Reset</button></div>
+ <div id="subjects"></div>
+</div>
+<div id="reason" class="panel hidden"></div><div id="math" class="panel hidden"></div><div id="gk" class="panel hidden"></div><div id="lang" class="panel hidden"></div>
+<div id="plan" class="panel hidden">
+ <section class="card"><h2>दैनिक पढ़ाई का ढाँचा</h2>
+ <ul>
+ <li><b>GK/GS – 75 मिनट:</b> एक छोटा टॉपिक + 15–25 MCQ + गलतियों का नोट।</li>
+ <li><b>Maths – 60 मिनट:</b> कॉन्सेप्ट 20 मिनट + सवाल 30 मिनट + गलत सवाल 10 मिनट।</li>
+ <li><b>Reasoning – 45 मिनट:</b> एक टॉपिक के timed सवाल और गलतियों की समीक्षा।</li>
+ <li><b>हिंदी – 45 मिनट:</b> व्याकरण/शब्दावली + प्रश्न अभ्यास।</li>
+ <li><b>Revision – 20 मिनट:</b> कल के नोट्स और गलत प्रश्न।</li>
+ </ul>
+ <p class="note">समय अपनी उपलब्धता के अनुसार घटा-बढ़ा सकते हो। हर दिन चारों सेक्शन को थोड़ा छूना बेहतर है।</p></section>
+ <section class="card"><h2>साप्ताहिक रूटीन</h2><ul>
+ <li>सोम–शुक्र: नए कॉन्सेप्ट + रोज़ प्रश्न अभ्यास।</li>
+ <li>शनिवार: चारों सेक्शन का sectional test और गलतियों की कॉपी।</li>
+ <li>रविवार: एक full mock, फिर कमजोर टॉपिक का revision।</li>
+ <li>हर 7 दिन: जिन टॉपिक्स में accuracy कम है, उन्हें अगले सप्ताह High focus में लाओ।</li>
+ </ul></section>
+ <section class="card"><h2>क्या नहीं करना है?</h2><ul>
+ <li>GK में बहुत गहराई के शोध-स्तर के तथ्य, लंबे विवरण और अनावश्यक दुर्लभ नाम याद करने में समय मत लगाओ।</li>
+ <li>Maths में बहुत कठिन ओलंपियाड स्तर के सवालों पर मत अटकना; पहले SSC स्तर की speed और accuracy।</li>
+ <li>Reasoning में एक ही प्रकार के सवाल लगातार हल न करो; mixed practice भी करो।</li>
+ <li>हिंदी में केवल शब्द याद न करो; नियम समझकर प्रश्न लगाओ।</li>
+ <li>Low priority का अर्थ छोड़ना नहीं—पहले उसका बेसिक और फिर समय मिलने पर विस्तार।</li>
+ </ul></section>
+</div>
+<footer>SSC GD 2027 · अपनी तैयारी के अनुसार Priority बदलते रहो · यह अभ्यास-सहायक चेकलिस्ट है, आधिकारिक syllabus का विकल्प नहीं।</footer>
+</main>
+<script>
+const data=[
+{key:"reason",name:"Reasoning – सामान्य बुद्धिमत्ता",topics:[
+["HIGH","Analogy / समानता","शब्द, संख्या, अक्षर और आकृति आधारित समानता; relation पहचानना।"],
+["HIGH","Classification / Odd One Out","शब्द, संख्या, अक्षर और figure में अलग विकल्प।"],
+["HIGH","Number Series","अंतर, गुणा, भाग, वर्ग/घन, मिश्रित पैटर्न।"],
+["HIGH","Alphabet और Alphanumeric Series","अक्षर क्रम, स्थान मान, मिश्रित श्रृंखला।"],
+["HIGH","Coding-Decoding","letter shifting, शब्द कोड, pattern और नए प्रकार।"],
+["HIGH","Mathematical Operations","चिह्न बदलना, समीकरण और BODMAS आधारित सवाल।"],
+["HIGH","Non-verbal Reasoning","figure series, embedded figure, mirror/water image।"],
+["MEDIUM","Blood Relation","family tree, coded relation, पीढ़ी आधारित सवाल।"],
+["MEDIUM","Direction and Distance","दिशा, मोड़, अंतिम दिशा और दूरी।"],
+["MEDIUM","Order and Ranking","ऊपर/नीचे से स्थान, कुल व्यक्तियों की संख्या।"],
+["MEDIUM","Venn Diagram","समूहों का संबंध और diagram आधारित निष्कर्ष।"],
+["MEDIUM","Syllogism","कथन और निष्कर्ष; basic Venn method।"],
+["MEDIUM","Missing Number","box, matrix और संख्या पैटर्न।"],
+["MEDIUM","Paper Folding/Cutting","कागज मोड़ने और काटने के बाद आकृति।"],
+["MEDIUM","Figure Counting","त्रिभुज, वर्ग और अन्य आकृतियों की गिनती।"],
+["LOW","Calendar और Clock","दिन/तारीख तथा घड़ी के basic सवाल।"],
+["LOW","Mirror/Water Image के कठिन रूप","पहले सामान्य आकृतियाँ; बहुत जटिल puzzles पर कम समय।"],
+["LOW","लंबे multi-condition puzzles","बेसिक SSC स्तर के बाद ही कठिन अभ्यास।"]
+]},
+{key:"math",name:"Maths – प्रारंभिक गणित",topics:[
+["HIGH","Number System","संख्या प्रकार, divisibility, remainder, factors, place value।"],
+["HIGH","Simplification और BODMAS","भिन्न, दशमलव, brackets, operations का क्रम।"],
+["HIGH","Percentage","प्रतिशत परिवर्तन, वृद्धि-कमी, fraction conversion।"],
+["HIGH","Ratio and Proportion","अनुपात, समानुपात, साझेदारी की नींव।"],
+["HIGH","Average","औसत, नया सदस्य जोड़ना/हटाना, संयुक्त औसत।"],
+["HIGH","Profit, Loss और Discount","CP, SP, MP, successive discount के सामान्य सवाल।"],
+["HIGH","Simple Interest और Compound Interest","मूलधन, दर, समय, अंतर और basic compounding।"],
+["HIGH","Time and Work","एक दिन का काम, दक्षता, साथ मिलकर काम।"],
+["HIGH","Time, Speed and Distance","गति-दूरी-समय, औसत गति, ट्रेन के basic सवाल।"],
+["MEDIUM","LCM और HCF","prime factorization, divisibility और word problems।"],
+["MEDIUM","Mensuration 2D","वर्ग, आयत, त्रिभुज, वृत्त का perimeter/area।"],
+["MEDIUM","Mensuration 3D","घन, घनाभ, बेलन आदि का surface area/volume।"],
+["MEDIUM","Mixture / Partnership","मूल अनुपात और निवेश/लाभ का बँटवारा।"],
+["MEDIUM","Age Problems","वर्तमान/भूत/भविष्य की आयु के समीकरण।"],
+["MEDIUM","Data Interpretation","तालिका, bar graph और सरल chart।"],
+["LOW","बहुत कठिन Algebra","केवल बुनियादी समीकरण; उच्च स्तर की identities में न उलझो।"],
+["LOW","Advanced Geometry/Trigonometry","यदि आधिकारिक syllabus/प्रश्न-पैटर्न में सीमित हो तो केवल जरूरी basics।"],
+["LOW","लंबे shortcut tricks","पहले सही method और accuracy; trick बाद में।"]
+]},
+{key:"gk",name:"GK/GS – सामान्य ज्ञान एवं सामान्य विज्ञान",topics:[
+["HIGH","भारतीय इतिहास: प्राचीन","सिंधु घाटी: स्थल/विशेषताएँ; वैदिक काल; महाजनपद; बौद्ध-जैन धर्म; मौर्य और गुप्त।"],
+["HIGH","भारतीय इतिहास: आधुनिक","1857, कांग्रेस, स्वदेशी, असहयोग, सविनय अवज्ञा, भारत छोड़ो, प्रमुख नेता/अधिवेशन।"],
+["HIGH","भारतीय संविधान: मूल बातें","संविधान सभा, लागू होने की तारीख, प्रस्तावना, संघीय व्यवस्था, नागरिकता की मूल बातें।"],
+["HIGH","मौलिक अधिकार","अनुच्छेद 12–35 का विषयवार अर्थ; समानता, स्वतंत्रता, शोषण के विरुद्ध, धर्म, संस्कृति/शिक्षा, संवैधानिक उपचार।"],
+["HIGH","DPSP और मौलिक कर्तव्य","अनुच्छेद 36–51; अनुच्छेद 51A; अधिकार बनाम नीति निदेशक तत्व।"],
+["HIGH","संघीय कार्यपालिका और संसद","राष्ट्रपति, उपराष्ट्रपति, प्रधानमंत्री, मंत्रिपरिषद; लोकसभा/राज्यसभा, स्पीकर, विधेयक की मूल प्रक्रिया।"],
+["HIGH","न्यायपालिका और संवैधानिक संस्थाएँ","Supreme Court/High Court, न्यायिक समीक्षा, निर्वाचन आयोग, CAG, UPSC, वित्त आयोग।"],
+["HIGH","Biology: मानव शरीर","कोशिका, ऊतक, पाचन, श्वसन, रक्त/हृदय, उत्सर्जन, तंत्रिका तंत्र, हार्मोन।"],
+["HIGH","Biology: पोषण और रोग","विटामिन-स्रोत-कमी, पोषक तत्व, सामान्य रोग/कारक, टीकाकरण की मूल जानकारी।"],
+["HIGH","Chemistry: रोजमर्रा की रसायन","अम्ल-क्षार-लवण, pH, धातु-अधातु, मिश्रण/यौगिक, सामान्य गैसें।"],
+["HIGH","Physics: बुनियादी सिद्धांत","बल और गति, कार्य-ऊर्जा-शक्ति, गुरुत्व, प्रकाश, ध्वनि, ऊष्मा, विद्युत के basics।"],
+["HIGH","Current Affairs: राष्ट्रीय/अंतरराष्ट्रीय","हाल के प्रमुख घटनाक्रम, सरकारी फैसले, नियुक्तियाँ, सम्मेलन और महत्वपूर्ण रिपोर्ट। परीक्षा से पहले के लगभग 6–12 महीनों को प्राथमिकता से revise करो।"],
+["HIGH","खेल और पुरस्कार","टूर्नामेंट/विजेता, खेल शब्दावली, प्रमुख पुरस्कार, पद्म पुरस्कार, राष्ट्रीय खेल सम्मान।"],
+["MEDIUM","भारतीय भूगोल: भौतिक","हिमालय, पर्वत/पठार/मैदान, नदियाँ/उपनदियाँ, झीलें, बाँध, तट और द्वीप।"],
+["MEDIUM","भारतीय भूगोल: जलवायु/कृषि","मानसून, ऋतुएँ, मिट्टी, फसलें, सिंचाई, प्राकृतिक वनस्पति।"],
+["MEDIUM","विश्व और भारत का मानचित्र","महाद्वीप/महासागर, पड़ोसी देश, सीमाएँ, प्रमुख जलडमरूमध्य और स्थान।"],
+["MEDIUM","भारतीय अर्थव्यवस्था","राष्ट्रीय आय, GDP/GNP/NDP/NNP के अर्थ, मुद्रास्फीति, गरीबी, बेरोजगारी।"],
+["MEDIUM","बैंकिंग और बजट","RBI के कार्य, बैंक के प्रकार, repo/reverse repo का basic अर्थ, GST, बजट के सामान्य शब्द।"],
+["MEDIUM","पंचवर्षीय योजनाएँ और नीति आयोग","योजनाओं के उद्देश्य/काल के मुख्य तथ्य; योजना आयोग से नीति आयोग।"],
+["MEDIUM","Static GK: संगठन और मुख्यालय","प्रमुख राष्ट्रीय/अंतरराष्ट्रीय संगठन, स्थापना और मुख्यालय।"],
+["MEDIUM","कला और संस्कृति","शास्त्रीय/लोक नृत्य, संगीत, वाद्ययंत्र, त्योहार, मेले और प्रसिद्ध कलाकार।"],
+["MEDIUM","पुस्तकें, लेखक और विरासत","प्रमुख पुस्तक-लेखक, स्मारक, UNESCO विश्व धरोहर के प्रसिद्ध स्थल।"],
+["MEDIUM","राष्ट्रीय प्रतीक और महत्वपूर्ण दिवस","प्रतीक, दिवस-तिथि-थीम के चुनिंदा महत्वपूर्ण तथ्य।"],
+["MEDIUM","पर्यावरण और पारिस्थितिकी","ecosystem, food chain, biodiversity, प्रदूषण, राष्ट्रीय उद्यान/अभयारण्य।"],
+["MEDIUM","विज्ञान और तकनीक","अंतरिक्ष मिशन, उपग्रह, कंप्यूटर/डिजिटल तकनीक और प्रमुख वैज्ञानिक उपलब्धियाँ।"],
+["LOW","प्राचीन/मध्यकालीन राजाओं के अत्यधिक सूक्ष्म विवरण","पहले प्रमुख शासक, उपलब्धियाँ, युद्ध और कालक्रम; हर छोटे दरबारी/तारीख को रटने की जरूरत नहीं।"],
+["LOW","दुनिया के बहुत छोटे/दुर्लभ संगठन","पहले बड़े और बार-बार चर्चा में रहने वाले संगठन; अनजान सूचियों में अधिक समय न दो।"],
+["LOW","अत्यधिक विस्तृत आर्थिक सिद्धांत","स्कूल-स्तर की परिभाषाएँ और भारत से जुड़े तथ्य पर्याप्त; उच्च अर्थशास्त्र सिद्धांत नहीं।"],
+["LOW","बहुत पुराने Current Affairs","पहले परीक्षा से ठीक पहले के प्रासंगिक महीनों की तैयारी; पुराने वर्षों को केवल स्थायी महत्व होने पर।"],
+["LOW","दुर्लभ पुरस्कार/अल्पज्ञात कलाकारों की लंबी सूची","चुनिंदा राष्ट्रीय पुरस्कार और चर्चित विजेता; अनंत नाम याद न करो।"],
+["LOW","संविधान की हर धारा का शब्दशः पाठ","पहले महत्वपूर्ण अनुच्छेद, अनुसूचियाँ, संशोधन और संस्थाएँ; पूरे संविधान को लाइन-बाय-लाइन याद न करो।"],
+["HIGH","संविधान की 12 अनुसूचियाँ","1: राज्य/केंद्रशासित प्रदेश; 2: प्रमुख पदों के वेतन/भत्ते; 3: शपथ; 4: राज्यसभा सीटें; 5: अनुसूचित क्षेत्र/जनजाति प्रशासन; 6: असम, मेघालय, त्रिपुरा, मिजोरम के जनजातीय क्षेत्र; 7: संघ/राज्य/समवर्ती सूची; 8: 22 भाषाएँ; 9: कुछ कानूनों का संरक्षण; 10: दल-बदल; 11: पंचायत के 29 विषय; 12: नगरपालिकाओं के 18 विषय।"],
+["MEDIUM","महत्वपूर्ण संविधान संशोधन","42वाँ, 44वाँ, 52वाँ, 61वाँ, 73वाँ, 74वाँ, 86वाँ, 101वाँ, 103वाँ, 106वाँ—मुख्य बदलाव और विषय।"],
+["MEDIUM","महत्वपूर्ण अनुच्छेद समूह","अनुच्छेद 14–18 समानता; 19–22 स्वतंत्रता/सुरक्षा; 21A शिक्षा; 32 उपचार; 40 पंचायत; 44 समान नागरिक संहिता; 51A कर्तव्य; 72/161 क्षमादान; 110 धन विधेयक; 123 अध्यादेश; 143 सलाह; 148 CAG; 280 वित्त आयोग; 324 चुनाव आयोग; 352/356/360 आपातकाल; 368 संशोधन।"]
+]},
+{key:"lang",name:"हिंदी – भाषा सेक्शन",topics:[
+["HIGH","पर्यायवाची शब्द","प्रचलित और परीक्षा-उपयोगी शब्द; अर्थ के अनुसार सही पर्याय चुनना।"],
+["HIGH","विलोम शब्द","प्रचलित शब्दों के विपरीतार्थक शब्द और संदर्भ के अनुसार सही प्रयोग।"],
+["HIGH","वर्तनी शुद्धि","अशुद्ध-शुद्ध शब्द, सामान्य वर्तनी की गलतियाँ और सही रूप।"],
+["HIGH","मुहावरे और लोकोक्तियाँ","अर्थ, सही प्रयोग और वाक्य में उनका उपयोग।"],
+["HIGH","वाक्य शुद्धि","वाक्य में व्याकरण, लिंग-वचन, कारक, काल और शब्द-क्रम की अशुद्धियाँ।"],
+["HIGH","गद्यांश / अपठित बोध","मुख्य विचार, तथ्य, निष्कर्ष, संदर्भ से शब्दार्थ और शीर्षक।"],
+["HIGH","प्रशासनिक शब्दावली (अंग्रेज़ी से हिंदी)","प्रशासन, शासन, कार्यालय, न्याय, चुनाव और सरकारी कामकाज में प्रयुक्त अंग्रेज़ी शब्दों के प्रचलित हिंदी रूप। उदाहरण: Administration–प्रशासन, Constitution–संविधान, Government–सरकार, Department–विभाग, Ministry–मंत्रालय, Notification–अधिसूचना, Ordinance–अध्यादेश, Amendment–संशोधन, Appointment–नियुक्ति, Election–निर्वाचन, Jurisdiction–अधिकारिता, Tribunal–अधिकरण, Affidavit–शपथपत्र, Memorandum–ज्ञापन, Circular–परिपत्र, Resolution–संकल्प/प्रस्ताव, Implementation–कार्यान्वयन, Investigation–जाँच, Evidence–साक्ष्य, Witness–गवाह।"],
+["HIGH","कार्यालयी एवं पत्राचार शब्दावली","आवेदन, प्रतिवेदन, टिप्पणी, प्रारूप, संलग्नक, प्राप्ति, प्रेषक, प्रेषण, संदर्भ, अनुस्मारक, कार्यवाही, अनुमोदन, स्वीकृति, निरस्तीकरण, गोपनीय, तत्काल, प्रतिलिपि।"],
+["MEDIUM","तत्सम और तद्भव","प्रचलित शब्द-युग्म और उनकी पहचान।"],
+["MEDIUM","वाक्यांश के लिए एक शब्द","अक्सर प्रयुक्त परिभाषात्मक शब्द और उनके एक-शब्दीय रूप।"],
+["MEDIUM","संधि","स्वर, व्यंजन और विसर्ग संधि; विच्छेद और उदाहरण।"],
+["MEDIUM","समास","अव्ययीभाव, तत्पुरुष, द्वंद्व, द्विगु, कर्मधारय और बहुव्रीहि; विग्रह।"],
+["MEDIUM","उपसर्ग और प्रत्यय","शब्द निर्माण, मूल शब्द और अर्थ में बदलाव।"],
+["MEDIUM","संज्ञा, सर्वनाम, विशेषण और क्रिया","भेद, पहचान और वाक्य में प्रयोग।"],
+["MEDIUM","लिंग, वचन, कारक और काल","नियम, उदाहरण और सामान्य अशुद्धियाँ।"],
+["MEDIUM","अव्यय और विराम चिह्न","क्रिया-विशेषण, संबंधबोधक, समुच्चयबोधक, विस्मयादिबोधक तथा विराम चिह्नों का प्रयोग।"],
+["MEDIUM","रस, छंद और अलंकार","परिभाषा, प्रमुख भेद और सरल उदाहरण।"],
+["LOW","अत्यंत दुर्लभ शब्दावली","पहले सामान्य और परीक्षा-उपयोगी शब्द; बहुत साहित्यिक/कम प्रचलित शब्द बाद में।"],
+["LOW","कठिन साहित्यिक सिद्धांत","बुनियादी परिभाषा और पहचान तक; बहुत गहरी साहित्यिक आलोचना पर समय न लगाओ।"]
+]}
+];
+const root=document.getElementById("subjects");let total=0;
+function makeSection(s,container){let d=document.createElement("details");d.className="subject";d.open=false;let sum=document.createElement("summary");sum.innerHTML=`<span>${s.name}</span><small id="count-${s.key}">0/${s.topics.length} पूरे</small>`;d.append(sum);
+s.topics.forEach((t,i)=>{total++;let row=document.createElement("label");row.className="topic";let cb=document.createElement("input");cb.type="checkbox";cb.dataset.id=s.key+"-"+i;let body=document.createElement("div");body.className="topicbody";let nm=document.createElement("div");nm.className="topicname";nm.textContent=t[1];let detail=document.createElement("div");detail.className="detail";detail.textContent=t[2];let pill=document.createElement("span");pill.className="pill "+t[0].toLowerCase();pill.textContent=t[0]==="HIGH"?"सबसे पहले":(t[0]==="MEDIUM"?"इसके बाद":"अंत में");body.append(nm,detail);row.append(cb,body,pill);d.append(row);cb.addEventListener("change",()=>{row.classList.toggle("done",cb.checked);save();counts()})});container.append(d)}
+data.forEach(s=>{makeSection(s,root);let p=document.getElementById(s.key);let title=document.createElement("section");title.className="card";title.innerHTML=`<h2>${s.name}</h2><p class="note">PYQ-आधारित प्राथमिकता क्रम: सबसे पहले वाले टॉपिक्स ऊपर हैं। पढ़कर और प्रश्न लगाकर ही टिक करें।</p>`;p.append(title);makeSection(s,p)});
+let storageKey="sscgd2027-master-priority-v2";function save(){let a=[...document.querySelectorAll("input[data-id]:checked")].map(x=>x.dataset.id);localStorage.setItem(storageKey,JSON.stringify(a));}
+function counts(){let all=[...document.querySelectorAll("input[data-id]")],done=all.filter(x=>x.checked).length;document.getElementById("done").textContent=done+" पूरे";document.getElementById("total").textContent=all.length+" टॉपिक";document.getElementById("pct").textContent=Math.round(done/all.length*100)+"%";document.getElementById("fill").style.width=(done/all.length*100)+"%";data.forEach(s=>{let c=[...document.querySelectorAll(`#${s.key} input[data-id]`)].filter(x=>x.checked).length;document.getElementById("count-"+s.key).textContent=c+"/"+s.topics.length+" पूरे"})}
+try{let a=JSON.parse(localStorage.getItem(storageKey)||"[]");document.querySelectorAll("input[data-id]").forEach(x=>{x.checked=a.includes(x.dataset.id);if(x.checked)x.closest(".topic").classList.add("done")})}catch(e){}counts();
+document.getElementById("open").onclick=()=>document.querySelectorAll("details").forEach(x=>x.open=true);document.getElementById("close").onclick=()=>document.querySelectorAll("details").forEach(x=>x.open=false);
+document.getElementById("reset").onclick=()=>{if(confirm("सभी टिक मार्क हटाने हैं?")){document.querySelectorAll("input[data-id]").forEach(x=>{x.checked=false;x.closest(".topic").classList.remove("done")});save();counts()}};
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".panel").forEach(p=>p.classList.add("hidden"));document.getElementById(b.dataset.target).classList.remove("hidden")});
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(error => {
+      console.error("Service worker registration failed:", error);
+    });
+  });
+}
+</script>
+
+</body></html>
